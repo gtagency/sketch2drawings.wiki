@@ -16,8 +16,11 @@ This stuff just goes over what we discussed in the second week of meetings for s
 
 # Kaggle Datasets
 https://www.kaggle.com/arnaud58/landscape-pictures
+
 http://natural-scenes.cps.utexas.edu/db.shtml
+
 https://www.kaggle.com/kmader/food41
+
 https://www.kaggle.com/ktaebum/anime-sketch-colorization-pair
 
 # Possible Architectures
