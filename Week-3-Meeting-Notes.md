@@ -17,3 +17,4 @@
 * https://www.kaggle.com/alamson/safebooru
 * CelebA and LFW (for human faces)
 * https://www.gwern.net/Danbooru2020#danbooru2017
+* http://www.nurs.or.jp/~nagadomi/animeface-character-dataset/
